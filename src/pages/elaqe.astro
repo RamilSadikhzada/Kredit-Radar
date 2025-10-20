@@ -1,0 +1,67 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+<Base title="&#399;laq&#601; Bank Radar" description="Biziml&#601; &#601;laq&#601; saxlay&#305;n">
+  <Header currentPath={Astro.url.pathname} />
+  <main class="container-page py-10">
+    <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-100">&#399;laq&#601;</h1>
+
+    <section class="mt-6">
+      <h2 class="text-xl sm:text-2xl font-semibold text-slate-900 dark:text-slate-100">
+        Bank Radar — Azərbaycanda Bank Xidmətlərinin Real Vaxtda Müqayisə Platforması
+      </h2>
+
+      <h3 class="mt-4 text-lg font-semibold text-slate-900 dark:text-slate-100">Layihənin Təsviri:</h3>
+      <p class="mt-2 text-slate-600 dark:text-slate-300">
+        Bank Radar, Azərbaycanın bank sektorunda informasiyanın şəffaflığını artırmaq və istifadəçilərə maliyyə qərarlarını daha dəqiq vermək imkanı yaratmaq məqsədilə hazırlanmış innovativ rəqəmsal platformadır. Layihə, ölkədə fəaliyyət göstərən bütün əsas bankların depozit məhsulları, kredit təklifləri, gündəlik valyuta məzənnələri, həmçinin kredit və depozit kartları haqqında məlumatı bir mərkəzdə toplayaraq, istifadəçilərə real vaxt rejimində müqayisə və analiz imkanı təqdim edir.
+      </p>
+      <p class="mt-2 text-slate-600 dark:text-slate-300">
+       Bank Radar vasitəsilə istifadəçilər hər bir bank məhsulunun şərtlərini, faiz dərəcələrini, müddətini, əlavə xərclərini və digər parametrlərini asanlıqla müqayisə edə, şəxsi ehtiyaclarına ən uyğun variantı seçə bilirlər. Platforma ağıllı filtrləmə və sıralama mexanizmləri, vizual analitika paneli və dinamik məlumat bazası ilə tam inteqrasiya olunmuş şəkildə fəaliyyət göstərir.
+      </p>
+
+      <h3 class="mt-6 text-lg font-semibold text-slate-900 dark:text-slate-100">Əsas Funksionallıqlar:</h3>
+      <ul class="mt-2 list-disc pl-6 text-slate-700 dark:text-slate-200 space-y-2">
+        <li>
+          <span class="font-medium">Depozit və Kredit Faizlərinin Müqayisəsi:</span>
+          Azərbaycanın bütün bankları üzrə depozit və kredit faizləri real vaxtda yenilənir. İstifadəçi istədiyi parametrə əsasən ən sərfəli variantı seçə bilər.
+        </li>
+        <li>
+          <span class="font-medium">Valyuta Məzənnələrinin İzlənməsi:</span>
+          Gün ərzində baş verən məzənnə dəyişiklikləri operativ şəkildə təqdim olunur. İstifadəçilər həm gündəlik yenilənməni, həm də tarixi tendensiyaları izləyə bilirlər.
+        </li>
+        <li>
+          <span class="font-medium">Kart Məhsulları üzrə Müqayisə:</span>
+          Kredit və depozit kartlarının şərtləri, illik xidmət haqları, komissiyalar, bonus proqramları və cashback imkanları üzrə detallı müqayisə imkanı.
+        </li>
+        <li>
+          <span class="font-medium">Ağıllı Sıralama və Filtrləmə:</span>
+          İstifadəçi faiz dərəcəsinə, müddətə, minimum məbləğə, bank adına və ya məhsul növünə görə məlumatları asanlıqla filtrləyə bilir.
+        </li>
+        <li>
+          <span class="font-medium">Analitik Lövhə və Hesabatlar:</span>
+          Bazar ortalamaları, faiz dinamikası və məhsul payı üzrə vizual analitika təqdim olunur. Bu, həm fərdi istifadəçilər, həm də maliyyə analitikləri üçün obyektiv qərarvermə imkanı yaradır.
+        </li>
+        <li>
+          <span class="font-medium">Məlumatların Davamlı Yenilənməsi:</span>
+          Bütün məlumatlar bankların rəsmi mənbələri və açıq API inteqrasiyaları vasitəsilə gündəlik olaraq yenilənir.
+        </li>
+      </ul>
+
+      <h3 class="mt-6 text-lg font-semibold text-slate-900 dark:text-slate-100">Layihənin Məqsədi və Dəyəri:</h3>
+      <p class="mt-2 text-slate-600 dark:text-slate-300">
+        Bank Radar layihəsinin əsas məqsədi, Azərbaycan bank bazarında şəffaf, rəqabətədavamlı və istifadəçimərkəzli bir ekosistemin formalaşdırılmasına töhfə verməkdir. Platforma vasitəsilə həm fərdi və korporativ müştərilər, həm də maliyyə analitikləri və investorlar real bazar məlumatlarına çıxış əldə edir, bu isə ümumilikdə maliyyə savadlılığının artırılmasına, rəqabət mühitinin genişlənməsinə və bank sektorunda innovasiyaların təşviqinə xidmət edir.
+      </p>
+
+      <p class="mt-2 text-slate-600 dark:text-slate-300">
+        Nəticə olaraq, Bank Radar yalnız bir müqayisə aləti deyil, həm də ölkənin maliyyə bazarının inkişafına yönəlmiş strateji informasiya platformasıdır. Onun əsas missiyası – Azərbaycan vətəndaşlarına bank xidmətləri sahəsində şəffaflıq, rahatlıq və məlumat əsasında qərarvermə imkanları təqdim etməkdir.
+      </p>
+    </section>
+
+    <div class="mt-8">
+      <a href="/" class="btn-primary">Ana səhifəyə qayıt</a>
+    </div>
+  </main>
+  <Footer />
+</Base>

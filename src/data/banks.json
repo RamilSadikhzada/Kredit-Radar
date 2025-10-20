@@ -1,0 +1,241 @@
+[
+  {
+    "id": "abb",
+    "name": "ABB",
+    "logo": "/logos/abbbanklogo.svg",
+    "website": "https://abb-bank.az/az/ferdi/depozitler/digidepozit",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": {
+      "USD": {
+        "min": 300,
+        "end": { "1": 0.02, "3": 0.025, "6": 0.03, "9": null, "12": 0.035, "18": 0.035, "24": null, "36": null },
+        "monthly": { "1": 0.02, "3": 0.02, "6": 0.025, "9": null, "12": 0.03, "18": 0.03, "24": null, "36": null }
+      },
+      "AZN": {
+        "min": 300,
+        "end": { "1": 0.07, "3": 0.08, "6": 0.09, "12": 0.095, "18": 0.10 },
+        "monthly": { "3": 0.08, "6": 0.085, "12": 0.085, "18": 0.09 }
+      }
+    }
+  },
+  {
+    "id": "accessbank",
+    "name": "Access Bank",
+    "logo": "/logos/accessbanklogo.svg",
+    "website": "https://www.accessbank.az/az/private/deposits/timed/",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": {
+      "USD": {
+        "min": 50,
+        "end": { "1": null, "3": null, "6": 0.035, "9": null, "12": 0.04, "18": 0.04, "24": 0.035, "36": null },
+        "monthly": { "6": 0.03, "12": 0.035, "18": 0.035, "24": 0.03 }
+      },
+      "AZN": {
+        "min": 50,
+        "end": { "6": 0.1075, "12": 0.11, "18": 0.115, "24": 0.115 },
+        "monthly": { "6": 0.1025, "12": 0.105, "18": 0.11, "24": 0.11 }
+      }
+    }
+  },
+  {
+    "id": "afb",
+    "name": "AFB Bank",
+    "logo": "/logos/afbbanklogo.svg",
+    "website": "https://afb.az/muddetli-emanet",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": {
+      "USD": {
+        "min": 100,
+        "end": { "1": null, "3": 0.015, "6": 0.02, "9": 0.025, "12": 0.035, "18": 0.04, "24": 0.045, "36": 0.045 },
+        "monthly": { "3": 0.01, "6": 0.015, "9": 0.02, "12": 0.03, "18": 0.035, "24": 0.04, "36": 0.045 }
+      },
+      "AZN": {
+        "min": 100,
+        "end": { "3": 0.055, "6": 0.065, "9": 0.07, "12": 0.11, "18": 0.12, "24": 0.115, "36": 0.115 },
+        "monthly": { "3": 0.05, "6": 0.06, "9": 0.065, "12": 0.105, "18": 0.11, "24": 0.105, "36": 0.105 }
+      }
+    }
+  },
+  {
+    "id": "azerturk",
+    "name": "Azer Türk Bank",
+    "logo": "/logos/atbbanklogo.svg",
+    "website": "https://atb.az/klassik/",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": {
+      "USD": { "min": 1000, "end": { "12": 0.001 }, "monthly": {} },
+      "AZN": { "min": 1000, "end": { "12": 0.085, "18": 0.095, "24": 0.105 }, "monthly": { "12": 0.08, "18": 0.09, "24": 0.10 } }
+    }
+  },
+  {
+    "id": "asb",
+    "name": "Azerbaycan Senaye Bankı",
+    "logo": "/logos/asbbanklogo.svg",
+    "website": "https://www.asb.az/az/depozit/man-tl-r",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": {
+      "USD": { "min": 1000, "end": { "12": 0.02 }, "monthly": { "12": 0.015 } },
+      "AZN": { "min": 100, "end": { "1": 0.01, "3": 0.03, "6": 0.04, "9": 0.05, "12": 0.07 }, "monthly": { "12": 0.06 } }
+    }
+  },
+  {
+    "id": "avrasiya",
+    "name": "Bank Avrasiya",
+    "logo": "/logos/avrasiabanklogo.svg",
+    "website": "https://bankavrasiya.az/retail/deposits/klassik/",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": {
+      "USD": { "min": 1000, "end": { "12": 0.0225, "24": 0.025 }, "monthly": { "12": 0.02, "24": 0.0235 } },
+      "AZN": { "min": 1000, "end": { "12": 0.11, "18": 0.115, "24": 0.12 }, "monthly": { "12": 0.1075, "18": 0.1125, "24": 0.1175 } }
+    }
+  },
+  {
+    "id": "btb",
+    "name": "Bank BTB",
+    "logo": "/logos/btbbanklogo.svg",
+    "website": "https://www.btb.az/az/individual/deposits/mueddetli-emaneti-1",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": {
+      "USD": { "min": 100, "end": { "6": 0.0175, "9": 0.0175, "12": 0.025, "18": 0.025, "24": 0.025, "36": 0.025 }, "monthly": { "6": 0.0175, "9": 0.0175, "12": 0.025, "18": 0.025, "24": 0.025, "36": 0.025 } },
+      "AZN": { "min": 100, "end": { "6": 0.055, "9": 0.055, "12": 0.105, "18": 0.1125, "24": 0.1125, "36": 0.1125 }, "monthly": { "6": 0.045, "9": 0.045, "12": 0.10, "18": 0.11, "24": 0.11, "36": 0.11 } }
+    }
+  },
+  {
+    "id": "leobank",
+    "name": "Leo Bank",
+    "logo": "/logos/leobanklogo.svg",
+    "website": "https://leobank.az/az/deposit",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": { "USD": { "min": null, "end": {}, "monthly": {} }, "AZN": { "min": 100, "end": { "3": 0.09, "6": 0.11, "9": 0.11, "12": 0.12, "18": 0.12, "24": 0.12 }, "monthly": { "3": 0.085, "6": 0.105, "9": 0.105, "12": 0.115, "18": 0.115, "24": 0.115 } } }
+  },
+  {
+    "id": "bankofbaku",
+    "name": "Bank of Baku",
+    "logo": "/logos/abb.svg",
+    "website": "https://www.bankofbaku.com/az/emanetler/dinamik-emanet",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": {
+      "USD": { "min": 100, "end": { "1": 0.001, "3": 0.001, "6": 0.007, "9": 0.013, "12": 0.031, "18": 0.032, "24": 0.032, "36": 0.033 }, "monthly": { "1": 0.001, "3": 0.001, "6": 0.007, "9": 0.013, "12": 0.03, "18": 0.031, "24": 0.031, "36": 0.032 } },
+      "AZN": { "min": 100, "end": { "1": 0.055, "3": 0.055, "6": 0.095, "9": 0.095, "12": 0.115, "18": 0.115, "24": 0.11, "36": 0.11 }, "monthly": { "1": 0.055, "3": 0.055, "6": 0.09, "9": 0.09, "12": 0.1125, "18": 0.1125, "24": 0.105, "36": 0.105 } }
+    }
+  },
+  {
+    "id": "bankrespublika",
+    "name": "Bank Respublika",
+    "logo": "/logos/abb.svg",
+    "website": "https://www.bankrespublika.az/az/pages/muddetli-depozit",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": {
+      "USD": { "min": 100, "end": { "3": 0.03, "6": 0.03, "9": 0.03, "12": 0.035, "18": 0.035, "24": 0.0325, "36": 0.035 }, "monthly": { "3": 0.03, "6": 0.03, "9": 0.03, "12": 0.035, "18": 0.035 } },
+      "AZN": { "min": 100, "end": { "6": 0.065, "9": 0.065, "12": 0.095, "18": 0.10, "24": 0.105, "36": 0.105 }, "monthly": { "6": 0.055, "9": 0.055, "12": 0.09, "18": 0.0925, "24": 0.095, "36": 0.095 } }
+    }
+  },
+  {
+    "id": "vtb",
+    "name": "VTB Bank",
+    "logo": "/logos/abb.svg",
+    "website": "https://vtb.az/personal/deposits/affordable-savings/",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": {
+      "USD": { "min": 100, "end": { "3": 0.003, "6": 0.008, "9": 0.009, "12": 0.01, "18": 0.01, "24": 0.01 }, "monthly": { "3": 0.003, "6": 0.008, "9": 0.009, "12": 0.01, "18": 0.01, "24": 0.01 } },
+      "AZN": { "min": 100, "end": { "3": 0.03, "6": 0.04, "9": 0.06, "12": 0.115, "18": 0.115, "24": 0.11, "36": 0.11 }, "monthly": { "3": 0.02, "6": 0.03, "9": 0.05, "12": 0.11, "18": 0.11, "24": 0.105, "36": 0.105 } }
+    }
+  },
+  {
+    "id": "expressbank",
+    "name": "Expressbank",
+    "logo": "/logos/abb.svg",
+    "website": "https://www.expressbank.az/az/deposit/klassik-emanet",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": {
+      "USD": { "min": 500, "end": { "3": 0.015, "6": 0.02, "9": 0.02, "12": 0.025, "18": 0.025, "24": 0.025, "36": 0.025 }, "monthly": { "3": 0.015, "6": 0.02, "9": 0.02, "12": 0.025, "18": 0.025, "24": 0.025, "36": 0.025 } },
+      "AZN": { "min": 500, "end": { "3": 0.075, "6": 0.10, "9": 0.10, "12": 0.11, "18": 0.115, "24": 0.11, "36": 0.11 }, "monthly": { "3": 0.07, "6": 0.095, "9": 0.095, "12": 0.105, "18": 0.105, "24": 0.10, "36": 0.10 } }
+    }
+  },
+  {
+    "id": "xalqbank",
+    "name": "Xalq Bank",
+    "logo": "/logos/abb.svg",
+    "website": "https://www.xalqbank.az/az/ferdi/emanetler/muddetli/faiz-dereceleri",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": { "USD": { "min": 100, "end": { "6": 0.02, "12": 0.03 }, "monthly": { "6": 0.015, "12": 0.02 } }, "AZN": { "min": 100, "end": { "3": 0.085, "6": 0.105, "12": 0.11, "18": 0.11, "24": 0.11 }, "monthly": { "3": 0.075, "6": 0.10, "12": 0.105, "18": 0.105, "24": 0.105 } } }
+  },
+  {
+    "id": "kapital",
+    "name": "Kapital Bank",
+    "logo": "/logos/Kapitalbanklogo.svg",
+    "website": "https://www.kapitalbank.az/deposits/kapital",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": {
+      "USD": { "min": 1, "end": { "1": 0.02, "3": 0.025, "6": 0.03, "12": 0.03, "18": 0.03, "24": 0.025, "36": 0.025 }, "monthly": { "3": 0.02, "6": 0.025, "12": 0.027, "18": 0.027, "24": 0.022, "36": 0.022 } },
+      "AZN": { "min": 1, "end": { "3": 0.08, "6": 0.10, "12": 0.10, "18": 0.10, "24": 0.08, "36": 0.08 }, "monthly": { "3": 0.07, "6": 0.09, "12": 0.09, "18": 0.09, "24": 0.075, "36": 0.075 } }
+    }
+  },
+  {
+    "id": "pasha",
+    "name": "Pasha Bank",
+    "logo": "/logos/abb.svg",
+    "website": "https://www.pashabank.az/static,106/lang,az/",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": { "USD": { "min": 1000, "end": { "6": 0.0001, "12": 0.0005, "24": 0.001, "36": 0.002 }, "monthly": { "6": 0.0001, "12": 0.0005, "24": 0.001, "36": 0.002 } }, "AZN": { "min": 1000, "end": { "6": 0.028, "12": 0.045, "24": 0.0525, "36": 0.055 }, "monthly": { "6": 0.028, "12": 0.0425, "24": 0.05, "36": 0.0525 } } }
+  },
+  {
+    "id": "rabitabank",
+    "name": "Rabitəbank",
+    "logo": "/logos/rabita.svg",
+    "website": "https://www.rabitabank.com/ferdi/emanetler-az/universal-emanet-az",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": {
+      "USD": { "min": 200, "end": { "3": 0.035, "6": 0.0375, "9": 0.0375, "12": 0.04, "18": 0.04, "24": 0.038 }, "monthly": { "6": 0.0325, "9": 0.035, "12": 0.036, "18": 0.036, "24": 0.036 } },
+      "AZN": { "min": 200, "end": { "3": 0.08, "6": 0.10, "9": 0.10, "12": 0.115, "18": 0.12, "24": 0.1175, "36": 0.115 }, "monthly": { "3": 0.07, "6": 0.09, "9": 0.09, "12": 0.11, "18": 0.12, "24": 0.11, "36": 0.1075 } }
+    }
+  },
+  {
+    "id": "premiumbank",
+    "name": "Premium Bank",
+    "logo": "/logos/abb.svg",
+    "website": "https://www.premiumbank.az/az/for-life/deposits/premium-emanet-digital/",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": { "USD": { "min": 1000, "end": { "12": 0.025, "18": 0.025, "24": 0.025, "36": 0.025 }, "monthly": {} }, "AZN": { "min": 1000, "end": { "6": 0.065, "12": 0.095, "18": 0.095, "24": 0.105, "36": 0.105 }, "monthly": { "6": 0.06, "12": 0.09, "18": 0.09, "24": 0.10, "36": 0.10 } } }
+  },
+  {
+    "id": "turanbank",
+    "name": "Turan Bank",
+    "logo": "/logos/abb.svg",
+    "website": "https://www.turanbank.az/az/pages/22/327",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": { "USD": { "min": 300, "end": { "6": 0.03, "9": 0.025, "12": 0.025, "18": 0.025, "24": 0.025, "36": 0.025 }, "monthly": { "9": 0.025, "12": 0.025, "18": 0.025, "24": 0.025, "36": 0.025 } }, "AZN": { "min": 300, "end": { "3": 0.10, "6": 0.10, "9": 0.115, "12": 0.12, "18": 0.12, "24": 0.12, "36": 0.12 }, "monthly": { "3": 0.08, "6": 0.08, "9": 0.11, "12": 0.12, "18": 0.12, "24": 0.12, "36": 0.12 } } }
+  },
+  {
+    "id": "yapikredi",
+    "name": "Yapi Kredi Bank",
+    "logo": "/logos/abb.svg",
+    "website": "https://www.yapikredi.com.az/az/standart-qazanc-emaneti",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": { "USD": { "min": 1000, "end": { "1": 0.0125, "3": 0.0135, "6": 0.015, "9": 0.016, "12": 0.0175, "24": 0.0175, "36": 0.0175 }, "monthly": {} }, "AZN": { "min": 1000, "end": { "1": 0.025, "3": 0.03, "6": 0.0375, "9": 0.045, "12": 0.055, "24": 0.055, "36": 0.055 }, "monthly": {} } }
+  },
+  {
+    "id": "yelobank",
+    "name": "Yelo Bank",
+    "logo": "/logos/abb.svg",
+    "website": "https://www.yelo.az/az/individuals/deposits/yelo-sabit/",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": { "USD": { "min": 100, "end": { "6": 0.035, "12": 0.03, "18": 0.025, "24": 0.025 }, "monthly": { "6": 0.03, "12": 0.025, "18": 0.022, "24": 0.022 } }, "AZN": { "min": 100, "end": { "3": 0.075, "6": 0.10, "12": 0.11, "18": 0.115, "24": 0.115 }, "monthly": { "3": 0.07, "6": 0.095, "12": 0.105, "18": 0.11, "24": 0.11 } } }
+  },
+  {
+    "id": "unibank",
+    "name": "Unibank",
+    "logo": "/logos/unibank.svg",
+    "website": "https://unibank.az/az/deposits/view/10/muddetli",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": { "USD": { "min": 500, "end": { "6": 0.03, "12": 0.045, "18": 0.032, "24": 0.032 }, "monthly": { "6": 0.025, "12": 0.04, "18": 0.03, "24": 0.03 } }, "AZN": { "min": 500, "end": { "3": 0.08, "6": 0.095, "12": 0.11, "18": 0.115, "24": 0.12 }, "monthly": { "3": 0.07, "6": 0.09, "12": 0.10, "18": 0.11, "24": 0.115 } } }
+  },
+  {
+    "id": "ziraataz",
+    "name": "Ziraat Bank Azərbaycan",
+    "logo": "/logos/abb.svg",
+    "website": "https://ziraatbank.az/az/term-deposits",
+    "rates": { "AZN": 0.12, "USD": 0.03 },
+    "deposit": { "USD": { "min": 1000, "end": { "9": 0.0325, "12": 0.035, "18": 0.0375, "24": 0.0375, "36": 0.035 }, "monthly": { "6": 0.025, "9": 0.03, "12": 0.0325, "18": 0.035, "24": 0.035, "36": 0.0325 } }, "AZN": { "min": 1000, "end": { "9": 0.0825, "12": 0.0875, "18": 0.0925, "24": 0.0875, "36": 0.0825 }, "monthly": { "6": 0.055, "9": 0.075, "12": 0.085, "18": 0.09, "24": 0.085, "36": 0.08 } } }
+  }
+]

@@ -1,0 +1,21 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+<Base title="Kard müqayisəsi | Bank Radar" description="Azərbaycandakı bank kartlarını müqayisə edin">
+  <Header currentPath={Astro.url.pathname} />
+  <main class="container-page py-10">
+    <h1 class="flex items-center gap-3 text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-100">
+      <img src="/sections/card.svg" alt="Kard" class="h-8 w-8" />
+      Kard müqayisəsi
+    </h1>
+    <p class="mt-2 text-slate-600 dark:text-slate-300">Bütün bankların kartlarını buradan siyahılayacağıq və eyni anda 2–3 kartı canlı müqayisə etmək mümkün olacaq. Tezliklə.</p>
+
+    <div class="mt-6 card p-5">
+      <div class="text-sm text-slate-600 dark:text-slate-300">Müqayisə interfeysi burada yerləşəcək. (Placeholder)</div>
+    </div>
+  </main>
+  <Footer />
+</Base>
+

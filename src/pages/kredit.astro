@@ -1,0 +1,20 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+<Base title="Kredit müqayisəsi — Tezliklə" description="Kredit məhsullarını müqayisə">
+  <Header currentPath={Astro.url.pathname} />
+  <main class="container-page py-10">
+    <h1 class="flex items-center gap-3 text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-100">
+      <img src="/sections/credit.svg" alt="Kredit" class="h-8 w-8" />
+      Kredit müqayisəsi — Tezliklə
+    </h1>
+    <p class="mt-2 text-slate-600 dark:text-slate-300">Yaxın günlərdə kredit məhsullarını faiz, aylıq ödəniş və ümumi dəyərə görə müqayisə edə biləcəksiniz.</p>
+    <div class="mt-6">
+      <a href="/" class="btn-primary">Ana səhifəyə qayıt</a>
+    </div>
+  </main>
+  <Footer />
+</Base>
+

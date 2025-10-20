@@ -1,0 +1,49 @@
+<button id="theme-toggle" class="group relative inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-200/70 bg-white/80 backdrop-blur text-amber-500 hover:bg-white hover:shadow-md transition focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 dark:border-slate-700 dark:bg-slate-800/70 dark:text-sky-300" aria-label="T&uuml;nd/i&#351;&#305;ql&#305; rejim" aria-pressed="false">
+  <span class="pointer-events-none absolute inset-0 rounded-full bg-gradient-to-br from-amber-400/20 to-amber-600/10 opacity-0 blur-[2px] transition group-hover:opacity-100 dark:from-sky-400/20 dark:to-indigo-600/10"></span>
+  <span class="sr-only">T&uuml;nd/i&#351;&#305;ql&#305; rejim</span>
+  <!-- Sun icon (light mode) -->
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-5 w-5 hidden dark:block transition-transform duration-300 group-hover:rotate-6">
+    <circle cx="12" cy="12" r="4" fill="currentColor" class="opacity-90"/>
+    <g stroke-linecap="round">
+      <path d="M12 2.75v2.5"/>
+      <path d="M12 18.75v2.5"/>
+      <path d="M21.25 12h-2.5"/>
+      <path d="M5.25 12h-2.5"/>
+      <path d="M17.3 6.7l1.77-1.77"/>
+      <path d="M4.93 19.07l1.77-1.77"/>
+      <path d="M17.3 17.3l1.77 1.77"/>
+      <path d="M4.93 4.93l1.77 1.77"/>
+    </g>
+  </svg>
+  <!-- Moon icon (dark mode) -->
+  <svg viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5 block dark:hidden transition-transform duration-300 group-hover:-rotate-6">
+    <path d="M21.5 14.5A9 9 0 1 1 9.5 2.5 7.5 7.5 0 0 0 21.5 14.5Z"/>
+    <circle cx="17" cy="7" r="1" class="opacity-70"/>
+    <circle cx="19" cy="9" r="0.8" class="opacity-50"/>
+  </svg>
+</button>
+
+<script>
+  const root = document.documentElement;
+  const btn = document.getElementById('theme-toggle');
+  const apply = (mode) => {
+    if (mode === 'dark') root.classList.add('dark');
+    else root.classList.remove('dark');
+    try { localStorage.setItem('theme', mode); } catch {}
+    btn?.setAttribute('aria-pressed', mode === 'dark' ? 'true' : 'false');
+  };
+
+  (() => {
+    try {
+      const stored = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const mode = stored || (prefersDark ? 'dark' : 'light');
+      apply(mode);
+    } catch {}
+  })();
+
+  btn?.addEventListener('click', () => {
+    const next = root.classList.contains('dark') ? 'light' : 'dark';
+    apply(next);
+  });
+</script>

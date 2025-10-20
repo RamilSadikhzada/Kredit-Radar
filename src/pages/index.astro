@@ -1,0 +1,28 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import ServiceCard from "../components/ServiceCard.astro";
+---
+<Base title="Bank Radar | Hansı xidməti istəyirsiniz?" description="Bank xidmətlərini şəffaf və etibarlı şəkildə müqayisə edin">
+  <Header currentPath={Astro.url.pathname} />
+  <main class="container-page py-10">
+    <section class="text-center py-8">
+      <div class="inline-flex items-center rounded-full bg-brand-50 text-brand-700 px-3 py-1 text-sm font-medium">Stabil və dəqiq müqayisə</div>
+      <h1 class="mt-3 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-slate-100">Hansı xidməti istəyirsiniz?</h1>
+      <p class="mt-2 text-slate-600 dark:text-slate-300 text-base sm:text-lg">Bank xidmətlərini şəffaf və etibarlı şəkildə müqayisə edin.</p>
+    </section>
+
+    <section class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <ServiceCard href="/depozit" title="Depozit müqayisəsi" description="Faiz dərəcələri, müddətlər və gəlirlilik" />
+      <ServiceCard href="/kredit" title="Kredit müqayisəsi" description="Faiz, aylıq ödəniş və ümumi dəyər" comingSoon />
+      <ServiceCard href="/valyuta" title="Valyuta müqayisəsi" description="Məzənnələr və valyuta kalkulyatoru" comingSoon />
+    </section>
+
+    <section class="mt-6 grid grid-cols-1">
+      <ServiceCard href="/kard" title="Kard müqayisəsi" description="Bank kartlarını canlı müqayisə edin" comingSoon />
+    </section>
+  </main>
+  <Footer />
+</Base>
+

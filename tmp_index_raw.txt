@@ -1,0 +1,66 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import ServiceCard from "../components/ServiceCard.astro";
+---
+<Base title="Bank Radar — Hansı xidməti istəyirsiniz?" description="Azərbaycan banklarının kredit, depozit və valyuta xidmətlərini dəqiq müqayisə edin">
+  <Header currentPath={Astro.url.pathname} />
+  <main class="container-page py-10">
+    <section class="text-center py-8">
+      <div class="inline-flex items-center rounded-full bg-brand-50 text-brand-700 px-3 py-1 text-sm font-medium">Stabil və dəqiq müqayisə</div>
+      <h1 class="mt-3 text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-slate-100">
+        Hansı xidməti istəyirsiniz?
+      </h1>
+      <p class="mt-2 text-slate-600 dark:text-slate-300 text-base sm:text-lg">
+  <span id="hero-typing"></span>
+  <span id="hero-caret" class="inline-block w-[1px] h-5 align-[-2px] ml-1 bg-brand-600"></span>
+  <span class="sr-only">Bank xidm?tl?rini s?ffaf v? etibarli s?kild? m�qayis? edin.</span>
+</p>
+
+<script is:inline>
+  const t = document.getElementById("hero-typing");
+  const c = document.getElementById("hero-caret");
+  const text = "Bank xidm\u0259tl\u0259rini \u015F\u0259ffaf v\u0259 etibarl\u0131 \u015F\u0259kild\u0259 m\u00FCqayis\u0259 edin..";
+  const charDelay = 40; // slow typing
+  const spaceBonus = 30; // extra pause after spaces
+  let i = 0;
+  function tick(){
+    if(!t) return;
+    if(i < text.length){
+      t.textContent += text[i];
+      const delay = text[i] === ' ' ? charDelay + spaceBonus : charDelay;
+      i++;
+      setTimeout(tick, delay);
+    }
+  }
+  setTimeout(tick, 400);
+  if (c) setInterval(() => c.classList.toggle("opacity-0"), 500);
+</script>
+    </section>
+
+    <section class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <ServiceCard
+        href="/depozit"
+        title="Depozit müqayisəsi"
+        description="Faiz dərəcələri, müddətlər və gəlirlilik"
+      />
+
+      <ServiceCard
+        href="/kredit"
+        title="Kredit müqayisəsi"
+        description="Faiz, aylıq ödəniş və ümumi dəyər"
+        comingSoon
+      />
+
+      <ServiceCard
+        href="/valyuta"
+        title="Valyuta müqayisəsi"
+        description="Məzənnələr və valyuta kalkulyatoru"
+        comingSoon
+      />
+    </section>
+  </main>
+  <Footer />
+</Base>
+

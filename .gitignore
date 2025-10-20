@@ -1,0 +1,23 @@
+# Node/Astro project ignores
+node_modules/
+dist/
+.astro/
+.vercel/
+.netlify/
+
+# Env/config
+.env
+.env.*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs and reports
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+*.local

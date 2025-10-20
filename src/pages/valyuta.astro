@@ -1,0 +1,20 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+<Base title="Valyuta müqayisəsi — Tezliklə" description="Məzənnələr və valyuta kalkulyatoru">
+  <Header currentPath={Astro.url.pathname} />
+  <main class="container-page py-10">
+    <h1 class="flex items-center gap-3 text-2xl sm:text-3xl font-bold text-slate-900">
+      <img src="/sections/currency.svg" alt="Valyuta" class="h-8 w-8" />
+      Valyuta müqayisəsi — Tezliklə
+    </h1>
+    <p class="mt-2 text-slate-600">Yaxın günlərdə bankların məzənnələrini və çevrim kalkulyatorunu müqayisə edə biləcəksiniz.</p>
+    <div class="mt-6">
+      <a href="/" class="btn-primary">Ana səhifəyə qayıt</a>
+    </div>
+  </main>
+  <Footer />
+</Base>
+

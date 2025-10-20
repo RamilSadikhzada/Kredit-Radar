@@ -1,0 +1,20 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import DepositCompare from "../components/DepositCompare";
+import banks from "../data/banks.json";
+---
+<Base title="Depozit müqayisəsi — Bank Radar" description="Azərbaycan banklarında depozit gəlirliliyini müqayisə edin">
+  <Header currentPath={Astro.url.pathname} />
+  <main class="container-page py-8">
+    <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-100">Depozit müqayisəsi</h1>
+    <p class="mt-1 text-slate-600 dark:text-slate-300">Azərbaycan banklarında depozit gəlirliliyini müqayisə edin</p>
+
+    <section class="mt-6">
+      <DepositCompare client:load banks={banks} />
+    </section>
+  </main>
+  <Footer />
+</Base>
+
